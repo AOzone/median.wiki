@@ -20,10 +20,10 @@ Allows investors to purchase goods with cåin (Å) and retrieve them through the
 2.  mount the app by requiring it in `/lib/setup.coffee`
 3.  import the app stylesheets for stylus compilation in `/assets/all.styl`
 
-_Note: at this point you can test to see if the Goods page has been implemented by running these commands from the command line:
+_Note: at this point you can test to see if the Goods page has been implemented by running these commands from the command line:_
 1.  `make assets`
 2.  `npm run dev`
-Then wait a few moments for the build script to complete, then open `localhost:5000/goods` in a browser to check if the page is active._
+_Then wait a few moments for the build script to complete, then open `localhost:5000/goods` in a browser to check if the page is active._
 
 ####Part III: Set up a page for goods to be retrieved/consumed
 
