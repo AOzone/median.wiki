@@ -15,12 +15,12 @@ Allows investors to purchase goods with cåin (Å) and retrieve them through the
     1.  add templates for the goods listing page
   5.  add `/stylesheets` folder
     1.  add stylesheet for goods listing page
-    2.  add stylesheet for individual good page
   6.  add the map file with all the goods for sale
   7.  add the thumbnail image files to `/public/images`
-2.  require the app in lib/setup.coffee
+2.  mount the app by requiring it in `/lib/setup.coffee`
+3.  import the app stylesheets for stylus compilation in `/assets/all.styl`
 
-####Part II: Set up a page for goods to be retrieved/consumed
+####Part III: Set up a page for goods to be retrieved/consumed
 
 ####Part III: Connect purchases to the kernel and investor (user) database
 
