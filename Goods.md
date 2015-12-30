@@ -1,7 +1,8 @@
 Allows investors to purchase goods with cåin (Å) and retrieve them through the Åzone Futures Market website.
 
 ### Implementation
-Set up a listing page to display each of the goods being offered for purchase (which will be stored in a map)
+####Part I: Set up a listing page to display each of the goods being offered for purchase (which will be stored in a map)
+
 1.  Add new "Goods" app
   1.  add `/goods` folder in `/apps`
   2.  add `index.coffee` with routes for `/goods/*`
@@ -12,7 +13,6 @@ Set up a listing page to display each of the goods being offered for purchase (w
     4.  add handler to execute purchase of good and redirect to that good's page
   4.  add `/templates` folder
     1.  add templates for the goods listing page
-    2.  add template for an individual good page
   5.  add `/stylesheets` folder
     1.  add stylesheet for goods listing page
     2.  add stylesheet for individual good page
@@ -20,4 +20,8 @@ Set up a listing page to display each of the goods being offered for purchase (w
   7.  add the thumbnail image files to `/public/images`
 2.  require the app in lib/setup.coffee
 
-  3.  
+####Part II: Set up a page for goods to be retrieved/consumed
+
+####Part III: Connect purchases to the kernel and investor (user) database
+
+####Part IV: Add purchases to the investor's profile page
