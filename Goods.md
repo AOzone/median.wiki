@@ -11,9 +11,12 @@ Set up a listing page to display each of the goods being offered for purchase (w
     3.  add handler to render specific good based on markdown in map
     4.  add handler to execute purchase of good and redirect to that good's page
   4.  add `/templates` folder
-    1.  add template for goods listing page
+    1.  add template for the goods listing page
+    2.  add template for an individual good page
   5.  add `/stylesheets` folder
     1.  add stylesheet for goods listing page
+  6.  add the map file with all the goods for sale
+  7.  add the thumbnail image files to `/public/images`
 2.  require the app in lib/setup.coffee
-  2.  add `/stylesheets/index.styl` and add it to `assets
+
   3.  
