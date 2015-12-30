@@ -10,7 +10,6 @@ Allows investors to purchase goods with cåin (Å) and retrieve them through the
     1.  initialize with dependencies
     2.  add handler to render /goods template with list of goods from map
     3.  add handler to render specific good based on markdown in map
-    4.  add handler to execute purchase of good and redirect to that good's page
   4.  add `/templates` folder
     1.  add templates for the goods listing page
   5.  add `/stylesheets` folder
@@ -19,6 +18,7 @@ Allows investors to purchase goods with cåin (Å) and retrieve them through the
   7.  add the thumbnail image files to `/public/images`
 2.  mount the app by requiring it in `/lib/setup.coffee`
 3.  import the app stylesheets for stylus compilation in `/assets/all.styl`
+4.  add Goods to the main nav in `/components/nav/templates/index.jade`
 
 _Note: at this point you can test to see if the Goods page has been implemented by running these commands from the command line:_  
 1.  `make assets`  
@@ -26,8 +26,12 @@ _Note: at this point you can test to see if the Goods page has been implemented 
 _Then wait a few moments for the build script to complete, then open `localhost:5000/goods` in a browser to check if the page is active._
 
 ####Part III: Set up a page for goods to be retrieved/consumed
+1.  add template for the individual good page in `/apps/goods/templates`
+2.  add stylesheet for individual good page in `/apps/goods/stylesheets`
 
 ####Part III: Connect purchases to the kernel and investor (user) database
+1.  add handler to execute purchase of good and redirect to that good's page in `/apps/goods/routes.coffee`
+2.  add purchase method to 
 
 ####Part IV: Add purchases to the investor's profile page
 
