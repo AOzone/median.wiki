@@ -30,3 +30,6 @@ _Then wait a few moments for the build script to complete, then open `localhost:
 ####Part III: Connect purchases to the kernel and investor (user) database
 
 ####Part IV: Add purchases to the investor's profile page
+
+###Next Steps
+This can be further refined by adding a modal that gives more information to the potential buyer before they make their purchase.
