@@ -27,6 +27,7 @@ _Then wait a few moments for the build script to complete, then open `localhost:
 
 ####Part III: Set up a page for goods to be retrieved/consumed
 1.  add template for the individual good page in `/apps/goods/templates`
+2.  add request NPM module to `package.json` and run `npm update` on the command line
 2.  add stylesheet for individual good page in `/apps/goods/stylesheets`
 
 ####Part III: Connect purchases to the kernel and investor (user) database
