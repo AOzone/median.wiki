@@ -35,6 +35,11 @@ _Then wait a few moments for the build script to complete, then open `localhost:
 2.  add purchase method to 
 
 ####Part IV: Add purchases to the investor's profile page
+1.  add goods tab to `/apps/portfolio/templates/index.jade`
+2.  add GET route to handle /portfolio/:id/goods in `/apps/portfolio/index.coffee`
+3.  add route to render goods template in `/apps/portfolio/routes.coffee`
+4.  add template for the goods tab at `/apps/portfolio/templates/goods.jade`
+5.  add stylesheet for goods tab at `/apps/portfolio/stylesheets/goods.styl`
 
 ###Next Steps
 This can be further refined by adding a modal that gives more information to the potential buyer before they make their purchase.
