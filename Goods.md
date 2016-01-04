@@ -40,6 +40,7 @@ _Then wait a few moments for the build script to complete, then open `localhost:
 3.  add route to render goods template in `/apps/portfolio/routes.coffee`
 4.  add template for the goods tab at `/apps/portfolio/templates/goods.jade`
 5.  add stylesheet for goods tab at `/apps/portfolio/stylesheets/goods.styl`
+6.  import goods.styl into main index stylesheet at `/apps/portfolio/stylesheets/index.styl`
 
 ###Next Steps
 This can be further refined by adding a modal that gives more information to the potential buyer before they make their purchase.
